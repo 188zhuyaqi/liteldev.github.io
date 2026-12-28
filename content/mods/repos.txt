@@ -1,3 +1,4 @@
+188zhuyaqi/MoreInfo
 AFAlimru/BetterCommandsBE
 AFAlimru/ModMenuBE
 AFAlimru/Tessera
